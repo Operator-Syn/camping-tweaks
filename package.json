@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@minecraft/server": "^2.4.0"
+  },
+  "scripts": {
+    "build:addon": "node js-scripts/bump-version.js && rm -f CampingTweaks.mcaddon && zip -r CampingTweaks.mcaddon CampingTweaksBP CampingTweaksRP",
+    "build:addon:minor": "node js-scripts/bump-version.js --minor && rm -f CampingTweaks.mcaddon && zip -r CampingTweaks.mcaddon CampingTweaksBP CampingTweaksRP",
+    "build:addon:major": "node js-scripts/bump-version.js --major && rm -f CampingTweaks.mcaddon && zip -r CampingTweaks.mcaddon CampingTweaksBP CampingTweaksRP"
+  }
+}
