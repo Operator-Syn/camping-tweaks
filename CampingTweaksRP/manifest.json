@@ -4,20 +4,36 @@
     "name": "Camping Tweaks",
     "description": "Resources for Camping Tweaks",
     "uuid": "7f057f2b-8e7b-4215-8e64-cd80abd29680",
-    "version": [1, 0, 0],
-    "min_engine_version": [1, 20, 0]
+    "version": [
+      1,
+      0,
+      10
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
   },
   "modules": [
     {
       "type": "resources",
       "uuid": "e0d03eb3-062a-46a9-9119-283b02e23e1a",
-      "version": [1, 0, 0]
+      "version": [
+        1,
+        0,
+        10
+      ]
     }
   ],
   "dependencies": [
     {
       "uuid": "2f958273-578c-4fc8-a076-f8328f739c0f",
-      "version": [1, 0, 0]
+      "version": [
+        1,
+        0,
+        10
+      ]
     }
   ]
 }

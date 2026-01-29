@@ -4,27 +4,47 @@
     "name": "Camping Tweaks",
     "description": "Camping Tweaks gameplay pack",
     "uuid": "2f958273-578c-4fc8-a076-f8328f739c0f",
-    "version": [1, 0, 0],
-    "min_engine_version": [1, 20, 0]
+    "version": [
+      1,
+      0,
+      10
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
   },
   "modules": [
     {
       "type": "data",
       "uuid": "2faf3613-b5c6-422f-ab17-a7d5be3613ee",
-      "version": [1, 0, 0]
+      "version": [
+        1,
+        0,
+        10
+      ]
     },
     {
       "type": "script",
       "language": "javascript",
       "uuid": "61e26cfc-08ae-4feb-9a7f-dad2f3f6a101",
-      "version": [1, 0, 0],
+      "version": [
+        1,
+        0,
+        10
+      ],
       "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
     {
       "uuid": "7f057f2b-8e7b-4215-8e64-cd80abd29680",
-      "version": [1, 0, 0]
+      "version": [
+        1,
+        0,
+        10
+      ]
     },
     {
       "module_name": "@minecraft/server",
